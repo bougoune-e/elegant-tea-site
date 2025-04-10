@@ -1,0 +1,77 @@
+.menu-section {
+  text-align: center;
+  padding: 2rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menu-title {
+  font-size: 2.5rem;
+  color: #1a2942;
+  margin-bottom: 2rem;
+  font-family: 'Pacifico', cursive;
+}
+
+.category-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #f5f6f8;
+  color: #666;
+  transition: all 0.3s ease;
+  font-family: 'Pacifico', cursive;
+}
+
+.category-btn:hover {
+  background-color: #e67e22;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.category-btn.active {
+  background-color: #e67e22;
+  color: white;
+  box-shadow: 0 2px 10px rgba(230, 126, 34, 0.3);
+}
+
+.toppings-section {
+  margin-top: 2rem;
+}
+
+.toppings-section h3 {
+  color: #1a2942;
+  margin-bottom: 1rem;
+  font-family: 'Pacifico', cursive;
+}
+
+.toppings-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.topping-tag {
+  padding: 0.5rem 1rem;
+  background-color: #f5f6f8;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.topping-tag:hover {
+  background-color: #e0e2e5;
+  transform: translateY(-2px);
+} 

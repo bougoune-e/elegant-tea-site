@@ -1,0 +1,103 @@
+/* Login Modal Overlay */
+.login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center; /* Center modal horizontally */
+  align-items: center; /* Center modal vertically */
+  z-index: 1100; /* Ensure it's above header */
+}
+
+/* Login Modal Box */
+.login-modal {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  width: 400px; /* Adjust width as needed */
+  max-width: 90%;
+  position: relative; /* Needed for absolute positioning of close button */
+}
+
+/* Login Header */
+.login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #888;
+  position: absolute; /* Position relative to login-modal */
+  top: 10px;
+  right: 15px;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+/* Login Form */
+.login-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #d35400;
+}
+
+/* Optional: Link for registration or password reset */
+.login-options {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.login-options a {
+  color: #e67e22;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.login-options a:hover {
+  text-decoration: underline;
+} 

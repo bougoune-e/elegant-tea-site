@@ -1,0 +1,266 @@
+.contact-container {
+  padding: 5rem 2rem;
+  background-color: #f9f9f9;
+}
+
+.contact-container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+.contact-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.contact-info {
+  flex: 1;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover {
+  background-color: #f8f9fa;
+}
+
+.info-item i {
+  font-size: 1.5rem;
+  color: #00730d;
+  margin-right: 1rem;
+  width: 30px;
+}
+
+.info-item h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.info-item p {
+  margin: 0;
+  color: #666;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.open-status {
+  color: #00730d !important;
+  font-weight: 500;
+}
+
+.contact-form {
+  flex: 1;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #00730d;
+}
+
+.contact-form button {
+  background-color: #00730d;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.contact-form button:hover {
+  background-color: #005c0a;
+  transform: translateY(-2px);
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 1024px) {
+  .contact-wrapper {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-container h2 {
+    font-size: 2rem;
+  }
+
+  .info-item {
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-container {
+    padding: 3rem 1rem;
+  }
+
+  .contact-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .info-item i {
+    font-size: 1.2rem;
+  }
+
+  .info-item h3,
+  .info-item p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Social Media Section */
+.social-section {
+  background-color: #00730d;
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.social-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.social-icon {
+  color: white;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px);
+  border-color: #DEB887;
+  color: #DEB887;
+}
+
+.blog-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  border: 2px solid #DEB887;
+  color: #DEB887;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.blog-button:hover {
+  background-color: rgb(214, 210, 205);
+  color: #004D40;
+  transform: translateY(-2px);
+}
+
+/* Responsive styles for social section */
+@media (max-width: 768px) {
+  .social-links {
+    gap: 1rem;
+  }
+
+  .social-icon {
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+  }
+
+  .blog-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-section {
+    padding: 3rem 1rem;
+  }
+
+  .social-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .social-icon {
+    font-size: 1.2rem;
+    width: 40px;
+    height: 40px;
+  }
+} 

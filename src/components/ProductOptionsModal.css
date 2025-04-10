@@ -1,0 +1,129 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.close-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-button:hover {
+  color: #333;
+}
+
+.modal-content h2 {
+  font-family: 'Pacifico', cursive;
+  color: #1a2942;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.options-section {
+  margin-bottom: 2rem;
+}
+
+.options-section h3 {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.temperature-options,
+.price-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.option-btn {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #00730d;
+  border-radius: 25px;
+  background: white;
+  color: #00730d;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  min-width: 120px;
+  font-family: 'Pacifico', cursive;
+}
+
+.option-btn:hover {
+  background: #f0f8f0;
+  transform: translateY(-2px);
+}
+
+.option-btn.active {
+  background: #00730d;
+  color: white;
+}
+
+.add-to-cart-confirm {
+  background: #00730d;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  width: 100%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Pacifico', cursive;
+}
+
+.add-to-cart-confirm:hover {
+  background: #005c0a;
+  transform: scale(1.02);
+}
+
+@media (max-width: 480px) {
+  .modal-content {
+    padding: 1.5rem;
+  }
+
+  .temperature-options,
+  .price-buttons {
+    flex-direction: column;
+  }
+
+  .option-btn {
+    width: 100%;
+  }
+} 
